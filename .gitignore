@@ -1,0 +1,129 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.venv-win/
+venv/
+env/
+
+# UV cache and Python
+.uv-cache/
+.uv-python/
+
+# PyInstaller
+build/
+*.manifest
+
+# Temporary files
+*.log
+*.tmp
+scratch/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive data
+.env
+.env.*
+!.env.example
+
+# Local database and user data
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+backups/
+
+
+# All generated build folders
+**/build/
+**/dist/
+**/_internal/
+
+# Packaged client application
+NewPremierCNC_StudentManagement_Client/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Virtual environments
+**/.venv/
+**/.venv-win/
+**/venv/
+
+# UV cache
+**/.uv-cache/
+**/.uv-python/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+**/backups/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+
+# Node dependencies
+**/node_modules/
+
+# Frontend build files
+**/dist/
+**/build/
+**/*.tsbuildinfo
+
+# Python generated files
+**/__pycache__/
+*.pyc
+
+# Packaged applications
+*.exe
+*.dll
+**/_internal/
+
+# Old application backups
+src/receipt_app_backup_old/
+
+# Client packaged release
+NewPremierCNC_StudentManagement_Client/
+
+# Virtual environments
+.venv/
+.venv-win/
+.uv-cache/
+.uv-python/
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+backups/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Release ZIP files
+*.zip
+
+# Nested duplicate source package
+NewPremierCNC_StudentManagement_Source/
+
+# Temporary test reports
+system-test-*.txt
